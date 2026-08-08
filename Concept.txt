@@ -1,0 +1,65 @@
+Yes, absolutely. Text Detection with Python is a common and important Computer Vision task.
+
+The typical pipeline looks like this:
+
+    1. Text Detection → Find where text is located in an image.
+    2. Text Recognition (OCR) → Convert the detected text into editable text.
+
+Popular Python Libraries
+
+| Library                 | Purpose                                       |
+| ----------------------- | --------------------------------------------- |
+| OpenCV                  | Image preprocessing and text region detection |
+| EasyOCR                 | Detects and recognizes text easily            |
+| Tesseract (pytesseract) | OCR engine for extracting text                |
+| PaddleOCR               | Highly accurate text detection + recognition  |
+| CRAFT                   | Deep learning model for text detection        |
+| EAST                    | OpenCV deep learning text detector            |
+
+Example Applications
+📄 Document scanning
+🚗 Number plate recognition
+🛒 Reading product labels
+🏪 Shop sign recognition
+🧾 Receipt and invoice digitization
+📱 Business card scanning
+🌍 Translation apps (Google Lens style)
+
+
+# EasyOCR → Detect text and extract it.
+
+Go with EasyOCR because:
+
+✅ Simple installation
+✅ Better accuracy on real-world images
+✅ Combines text detection and recognition in one library
+✅ Widely used in modern Computer Vision tutorials and projects
+
+
+😘 Install it with: pip install easyocr opencv-python matplotlib numpy
+
+Learning Roadmap
+OpenCV → Read and preprocess images.
+EasyOCR → Detect text and extract it.
+Draw bounding boxes around detected text.
+Save the output image.
+Process webcam or video for real-time text detection.
+
+
+ Step 2 — Check Image Properties
+  - We want to understand the image before processing it.
+    print(image.shape)
+ 
+ Step 3 — Image Preprocessing
+   - The goal is to make the text clearer for OCR.
+   Original Image
+      ↓
+Grayscale
+      ↓
+Noise Reduction
+      ↓
+Thresholding
+      ↓
+Processed Image
+      ↓
+EasyOCR
